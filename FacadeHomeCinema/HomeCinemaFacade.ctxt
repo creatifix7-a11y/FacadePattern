@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=HomeCinemaFacade
+comment1.params=tv\ dvd\ sound
+comment1.target=HomeCinemaFacade(Fernseher,\ DVDPlayer,\ Soundanlage)
+comment2.params=film
+comment2.target=void\ startMovie(java.lang.String)
+comment3.params=
+comment3.target=void\ endMovie()
+numComments=4

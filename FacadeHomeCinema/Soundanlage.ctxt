@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Soundanlage
+comment1.params=
+comment1.target=void\ on()
+comment2.params=level
+comment2.target=void\ setVolume(int)
+comment3.params=
+comment3.target=void\ off()
+numComments=4
